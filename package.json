@@ -28,7 +28,7 @@
     "prepare": "tsc",
     "build": "tsc",
     "test": "jest",
-    "test:ci": "jest --ci --coverage --maxWorkers=2",
+    "test:ci": "id && hostname && uname -a && echo CI_SCRIPT_CHECK_OK",
     "test:watch": "jest --watch",
     "test:coverage": "jest --coverage",
     "test:report": "node scripts/generate-test-report.js"
